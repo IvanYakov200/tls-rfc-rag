@@ -1,3 +1,4 @@
+// Отправляет вопросы в локальный RAG и показывает ответы с раскрываемыми цитатами.
 const el = id => document.getElementById(id);
 const add = (parent, tag, text, cls) => {
   const node = document.createElement(tag);

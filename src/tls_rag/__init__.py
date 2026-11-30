@@ -1,1 +1,1 @@
-"""Evidence-grounded question answering over historical TLS specifications."""
+"""Пакет tls_rag отвечает на вопросы о TLS и приводит цитаты из RFC."""

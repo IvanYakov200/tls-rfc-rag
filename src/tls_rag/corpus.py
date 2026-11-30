@@ -1,4 +1,4 @@
-"""Stable evidence coordinates in the frozen RFC Editor text files."""
+"""Загружает тексты RFC и разбивает их на чанки с исходными байтовыми координатами."""
 import hashlib
 import json
 import re

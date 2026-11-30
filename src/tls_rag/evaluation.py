@@ -1,4 +1,4 @@
-"""Byte-range evidence coverage and validation of the frozen experiment."""
+"""Считает метрики поиска и проверяет результаты сохранённых экспериментов."""
 import json
 from math import log2
 from statistics import mean

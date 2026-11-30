@@ -1,4 +1,4 @@
-"""Russian query, scoped hybrid recall, listwise selection and cited generation."""
+"""Выполняет поиск, отбор чанков и генерацию ответа в выбранной конфигурации."""
 import re
 from collections import defaultdict
 from http.client import HTTPException

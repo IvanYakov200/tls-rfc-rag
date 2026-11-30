@@ -1,4 +1,4 @@
-"""Grade answers against references and each claim against its own citations."""
+"""Оценивает моделью-судьёй правильность ответа и обоснованность утверждений по их цитатам."""
 import json
 
 from .llm_client import structured_completion

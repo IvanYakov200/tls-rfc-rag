@@ -1,4 +1,4 @@
-"""Command-line interface for live generation and offline experiment review."""
+"""Разбирает команды терминала для запуска RAG и проверки результатов."""
 import argparse
 import json
 import sys

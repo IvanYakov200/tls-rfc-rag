@@ -1,4 +1,4 @@
-"""Measure direct on every distinct question and report scores from saved answers."""
+"""Запускает режим direct на наборах вопросов, организует оценку ответов и сводит метрики."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 import json

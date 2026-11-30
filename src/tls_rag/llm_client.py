@@ -1,4 +1,4 @@
-"""AnyModel API credentials and structured streaming transport."""
+"""Отправляет запросы к API AnyModel и собирает ответы модели из потока."""
 import json
 import os
 import subprocess

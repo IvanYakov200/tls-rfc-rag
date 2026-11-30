@@ -1,4 +1,4 @@
-"""Expand Russian questions into scoped English retrieval queries."""
+"""Преобразует части вопроса в английские поисковые запросы и объединяет их выдачи."""
 import json
 from itertools import chain, islice, zip_longest
 

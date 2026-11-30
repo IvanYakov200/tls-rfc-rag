@@ -1,4 +1,4 @@
-"""Structured passage selection and cited answer generation."""
+"""Отбирает пять чанков, нумерует выдержки и формирует ответ с цитатами."""
 import json
 import re
 from http.client import HTTPException

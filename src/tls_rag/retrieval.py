@@ -1,4 +1,4 @@
-"""Cross-lingual dense baseline and a one-variable lexical ablation."""
+"""Строит индекс эмбеддингов E5 и объединяет векторный поиск с лексическим поиском BM25."""
 import hashlib
 import json
 import math

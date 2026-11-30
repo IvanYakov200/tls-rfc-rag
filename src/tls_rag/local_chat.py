@@ -1,4 +1,4 @@
-"""Loopback-only browser interface for saved examples and optional live questions."""
+"""Запускает локальный веб-сервер для вопросов к RAG и просмотра сохранённых примеров."""
 import json
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path

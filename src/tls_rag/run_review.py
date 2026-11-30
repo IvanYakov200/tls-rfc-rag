@@ -1,4 +1,4 @@
-"""Offline manual review of one complete generation run."""
+"""Готовит ответы к ручной оценке, проверяет цитаты и пересчитывает метрики прогона."""
 import hashlib
 import json
 from pathlib import Path
